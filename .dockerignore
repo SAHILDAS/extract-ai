@@ -1,0 +1,15 @@
+.git
+.agents
+.aws
+.codex
+.venv
+.cache
+.env
+*.log
+__pycache__
+frontend/node_modules
+frontend/dist
+frontend/playwright-report
+frontend/test-results
+data/*.sqlite*
+data/evaluation-*.json
